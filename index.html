@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BiteFight Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="header">
+    <h1>BiteFight Clone</h1>
+    <p>Luptă pentru a câștiga monede și armuri!</p>
+  </div>
+
+  <div class="container">
+    <div class="player" id="player1">
+      <h2>VampirX</h2>
+      <div class="avatar">
+        <img src="images/armura1.png" alt="Armura" id="player1-armura">
+        <img src="images/arma.png" alt="Arma" id="player1-arma">
+      </div>
+      <button class="battle-btn" onclick="startBattle()">Luptă!</button>
+      <div class="stats">
+        <p>Putere: <span id="player1-power">50</span></p>
+        <p>Monede: <span id="player1-coins">100</span></p>
+      </div>
+    </div>
+
+    <div class="battle-zone">
+      <h2>Bătălia se desfășoară aici!</h2>
+      <div id="battle-result"></div>
+    </div>
+
+    <div class="player" id="player2">
+      <h2>VarcolacY</h2>
+      <div class="avatar">
+        <img src="images/armura2.png" alt="Armura" id="player2-armura">
+        <img src="images/arma.png" alt="Arma" id="player2-arma">
+      </div>
+      <button class="battle-btn" onclick="startBattle()">Luptă!</button>
+      <div class="stats">
+        <p>Putere: <span id="player2-power">45</span></p>
+        <p>Monede: <span id="player2-coins">150</span></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
